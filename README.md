@@ -6,13 +6,6 @@ An Android companion app for [ShelfStock](https://github.com/jasrulete/Shelfstoc
 admins: manage orders and inventory, get pushed the moment a new order comes
 in, and scan a barcode to pull up (or create) a product — all from a phone.
 
-## Screenshots
-
-<!-- Add screenshots here: login, orders list, order detail, scanner, and a
-     real push notification, plus a short GIF of scan -> product. -->
-
-Screenshots and the scan demo GIF live in [`docs/screenshots/`](docs/screenshots/).
-
 ## Features
 
 - **Order management with a status lifecycle** — view all orders, drill into
